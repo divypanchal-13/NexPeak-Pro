@@ -19,7 +19,7 @@ function Stats() {
 
                 </div>
                 <div className='col-6 m-auto text-center'>
-                    <img src='media/images/ecosystem.png' alt='Ecosystem' className='w-100 m-auto' />
+                    <img src='/images/ecosystem.png' alt='Ecosystem' className='w-100 m-auto' />
                     <a className="icon-link icon-link-hover text-decoration-none" href="#">
                         Explore our products
                         <svg xmlns="http://www.w3.org/2000/svg" class="bi" viewBox="0 0 16 16" aria-hidden="true">

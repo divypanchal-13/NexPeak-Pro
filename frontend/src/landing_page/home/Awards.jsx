@@ -5,7 +5,7 @@ function Awards() {
         <div className='container '>
             <div className='row mt-5 mb-5 pt-5'>
                 <div className='col-6 p-5'>
-                    <img src='media/images/largestBroker.svg' alt='' />
+                    <img src='/images/largestBroker.svg' alt='' />
                 </div>
                 <div className='col-6 p-5 mt-5'>
                     <h1>Largest stock broker in India</h1>
@@ -26,7 +26,7 @@ function Awards() {
                             </ul>
                         </div>
                     </div>
-                    <img src='media/images/pressLogos.png' alt='' className='w-100'/>
+                    <img src='/images/pressLogos.png' alt='' className='w-100'/>
                 </div>
             </div>
         </div>

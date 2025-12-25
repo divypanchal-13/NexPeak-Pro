@@ -5,7 +5,7 @@ function Education() {
         <div className='container '>
             <div className='row mt-5 mb-5 pt-5'>
                 <div className='col-6 p-5'>
-                    <img src='media/images/education.svg' alt='' />
+                    <img src='/images/education.svg' alt='' />
                 </div>
                 <div className='col-6 p-5 mt-5'>
                     <h1 className='fs-3 mb-5'>Free and open market education</h1>

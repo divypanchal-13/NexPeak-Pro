@@ -1,4 +1,4 @@
-// index.js --> App.jsx
+// index.js --> 
 
 import HomePage from "./landing_page/home/HomePage";
 
