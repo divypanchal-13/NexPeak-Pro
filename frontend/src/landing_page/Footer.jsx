@@ -5,7 +5,7 @@ function Footer() {
         <div className="container-fluid border-top ">
             <div className="row mx-5 ps-5 pt-5 ">
                 <div className="col">
-                    <img src="/images/Brand-Logo1.svg" alt="logo"  className='w-75 mb-3' />
+                    <img src="/images/Brand-Logo1.svg" alt="logo"  className='w-50 mb-2' />
                     <p className=''>&copy; 2010 - 2025, NexPeak Broking Ltd.</p>
                     <p>All rights reserved.</p>
                     <div className="display-flex">

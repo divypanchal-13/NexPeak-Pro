@@ -66,3 +66,24 @@ button:focus-visible {
     background-color: #f9f9f9;
   }
 } */
+body {
+  padding-top: 80px;
+}
+.teamHeroImg {
+  width: 20rem;
+  height: 20rem;
+  object-fit: cover;
+}
+.teamMemberImg {
+  width: 15rem;
+  height: 15rem;
+  object-fit: cover;
+}
+.transition {
+  transition: transform 0.3s ease;
+}
+
+.rotate {
+  transform: rotate(180deg);
+}
+
