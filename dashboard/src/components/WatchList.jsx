@@ -1,10 +1,72 @@
-import React, { useState } from "react";
+import React, { useState, useContext } from "react";
 import { Tooltip, Grow } from "@mui/material";
 import { KeyboardArrowDown, KeyboardArrowUp, BarChartOutlined, MoreHoriz, } from "@mui/icons-material";
-// import GeneralContext from "./GeneralContext";
+import GeneralContext from "./GeneralContext";
 import { watchlist } from "../data/data";
+import { DoughnutChart } from "./DoughnoutChart";
+
+// doughnoutChar --------->
+const labels = watchlist.map((subArray) => subArray["name"]);
 
 const WatchList = () => {
+
+  // doughnoutChar Start --------->
+  const data = {
+    labels,
+    datasets: [
+      {
+        label: "Price",
+        data: watchlist.map((stock) => stock.price),
+        backgroundColor: [
+          "rgba(255, 99, 132, 0.5)",
+          "rgba(54, 162, 235, 0.5)",
+          "rgba(255, 206, 86, 0.5)",
+          "rgba(75, 192, 192, 0.5)",
+          "rgba(153, 102, 255, 0.5)",
+          "rgba(255, 159, 64, 0.5)",
+        ],
+        borderColor: [
+          "rgba(255, 99, 132, 1)",
+          "rgba(54, 162, 235, 1)",
+          "rgba(255, 206, 86, 1)",
+          "rgba(75, 192, 192, 1)",
+          "rgba(153, 102, 255, 1)",
+          "rgba(255, 159, 64, 1)",
+        ],
+        borderWidth: 1,
+      },
+    ],
+  };
+  // doughnoutChar End --------->
+
+  // export const data = {
+  //   labels: ["Red", "Blue", "Yellow", "Green", "Purple", "Orange"],
+  // datasets: [
+  //   {
+  //     label: "# of Votes",
+  //     data: [12, 19, 3, 5, 2, 3],
+  //     backgroundColor: [
+  //       "rgba(255, 99, 132, 0.2)",
+  //       "rgba(54, 162, 235, 0.2)",
+  //       "rgba(255, 206, 86, 0.2)",
+  //       "rgba(75, 192, 192, 0.2)",
+  //       "rgba(153, 102, 255, 0.2)",
+  //       "rgba(255, 159, 64, 0.2)",
+  //     ],
+  //     borderColor: [
+  //       "rgba(255, 99, 132, 1)",
+  //       "rgba(54, 162, 235, 1)",
+  //       "rgba(255, 206, 86, 1)",
+  //       "rgba(75, 192, 192, 1)",
+  //       "rgba(153, 102, 255, 1)",
+  //       "rgba(255, 159, 64, 1)",
+  //     ],
+  //     borderWidth: 1,
+  //   },
+  // ],
+  // };
+
+
   return (
     <div className="watchlist-container">
       <div className="search-container">
@@ -25,6 +87,10 @@ const WatchList = () => {
           );
         })}
       </ul>
+
+      {/* doughnoutChar  ---------> */}
+      <DoughnutChart data={data}  />
+
     </div>
   );
 };
@@ -57,10 +123,10 @@ const WatchListItem = ({ stock }) => {
 };
 
 const WatchListActions = ({ uid }) => {
-  // const generalContext = useContext(GeneralContext);
+  const generalContext = useContext(GeneralContext);
 
   const handleBuyClick = () => {
-    // generalContext.openBuyWindow(uid);
+    generalContext.openBuyWindow(uid);
   };
 
   return (
@@ -69,7 +135,7 @@ const WatchListActions = ({ uid }) => {
         <Tooltip
           title="Buy (B)"
           placement="top"
-          arrow
+          arrow s
           slots={{ transition: Grow }}
           onClick={handleBuyClick}
         >
@@ -93,11 +159,11 @@ const WatchListActions = ({ uid }) => {
             <BarChartOutlined className="icon" />
           </button>
         </Tooltip>
-        <Tooltip 
-        title="More" 
-        placement="top" 
-        arrow s
-        lots={{ transition: Grow }}
+        <Tooltip
+          title="More"
+          placement="top"
+          arrow
+          lots={{ transition: Grow }}
         >
           <button className="action">
             <MoreHoriz className="icon" />
