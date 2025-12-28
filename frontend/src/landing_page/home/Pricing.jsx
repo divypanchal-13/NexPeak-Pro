@@ -17,7 +17,7 @@ function Pricing() {
                         See pricing
                         <svg
                             xmlns="http://www.w3.org/2000/svg"
-                            class="bi"
+                            className="bi"
                             viewBox="0 0 16 16"
                             aria-hidden="true"
                         >

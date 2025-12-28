@@ -9,14 +9,14 @@ function Footer() {
                     <p className=''>&copy; 2010 - 2025, NexPeak Broking Ltd.</p>
                     <p>All rights reserved.</p>
                     <div className="display-flex">
-                        <i class=" fa-brands fa-x-twitter me-2" ></i>
-                        <i class=" fa-brands fa-square-facebook me-2" ></i>
-                        <i class=" fa-brands fa-instagram me-2" ></i>
-                        <i class=" fa-brands fa-linkedin-in me-2" ></i>
+                        <i className=" fa-brands fa-x-twitter me-2" ></i>
+                        <i className=" fa-brands fa-square-facebook me-2" ></i>
+                        <i className=" fa-brands fa-instagram me-2" ></i>
+                        <i className=" fa-brands fa-linkedin-in me-2" ></i>
                         <hr />
-                        <i class=" fa-brands fa-youtube me-2" ></i>
-                        <i class=" fa-brands fa-whatsapp me-2" ></i>
-                        <i class=" fa-brands fa-telegram me-2" ></i>
+                        <i className=" fa-brands fa-youtube me-2" ></i>
+                        <i className=" fa-brands fa-whatsapp me-2" ></i>
+                        <i className=" fa-brands fa-telegram me-2" ></i>
                     </div>
                 </div>
                 <div className="col ">
@@ -108,16 +108,16 @@ function Footer() {
                     create a ticket here.
                 </p>
             </div>
-            <div class="d-flex flex-wrap justify-content-center gap-3 fs-5 mt-3 mb-5 ">
-                <a href="/nse" class="text-decoration-none text-secondary">NSE</a>
-                <a href="/bse" class="text-decoration-none text-secondary">BSE</a>
-                <a href="/mcx" class="text-decoration-none text-secondary">MCX</a>
-                <a href="/terms" class="text-decoration-none text-secondary">Terms &amp; conditions</a>
-                <a href="/policies" class="text-decoration-none text-secondary">Policies &amp; procedures</a>
-                <a href="/privacy" class="text-decoration-none text-secondary">Privacy policy</a>
-                <a href="/disclosure" class="text-decoration-none text-secondary">Disclosure</a>
-                <a href="/investor-attention" class="text-decoration-none text-secondary">For investor's attention</a>
-                <a href="/investor" class="text-decoration-none text-secondary">Investor</a>
+            <div className="d-flex flex-wrap justify-content-center gap-3 fs-5 mt-3 mb-5 ">
+                <a href="/nse" className="text-decoration-none text-secondary">NSE</a>
+                <a href="/bse" className="text-decoration-none text-secondary">BSE</a>
+                <a href="/mcx" className="text-decoration-none text-secondary">MCX</a>
+                <a href="/terms" className="text-decoration-none text-secondary">Terms &amp; conditions</a>
+                <a href="/policies" className="text-decoration-none text-secondary">Policies &amp; procedures</a>
+                <a href="/privacy" className="text-decoration-none text-secondary">Privacy policy</a>
+                <a href="/disclosure" className="text-decoration-none text-secondary">Disclosure</a>
+                <a href="/investor-attention" className="text-decoration-none text-secondary">For investor's attention</a>
+                <a href="/investor" className="text-decoration-none text-secondary">Investor</a>
             </div>
 
         </div>

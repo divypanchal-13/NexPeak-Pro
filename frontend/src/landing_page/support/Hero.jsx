@@ -32,12 +32,12 @@ function Hero() {
                 </div>
                 <div className="col-3 pe-5 my-3 ms-5">
                     <div className="list-group ">
-                        <li class="list-group-item active" aria-current="true">Quick Links</li>
-                        <a href="#" class="list-group-item list-group-item-action">1. Track account opening</a>
-                        <a href="#" class="list-group-item list-group-item-action">2. Track segment activation</a>
-                        <a href="#" class="list-group-item list-group-item-action">3. Intraday margins</a>
-                        <a href="#" class="list-group-item list-group-item-action">4. Kite user manual</a>
-                        <a href="#" class="list-group-item list-group-item-action">5. Learn how to create a ticket</a>
+                        <li className="list-group-item active" aria-current="true">Quick Links</li>
+                        <a href="#" className="list-group-item list-group-item-action">1. Track account opening</a>
+                        <a href="#" className="list-group-item list-group-item-action">2. Track segment activation</a>
+                        <a href="#" className="list-group-item list-group-item-action">3. Intraday margins</a>
+                        <a href="#" className="list-group-item list-group-item-action">4. Kite user manual</a>
+                        <a href="#" className="list-group-item list-group-item-action">5. Learn how to create a ticket</a>
                     </div>
                 </div>
             </div>
